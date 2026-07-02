@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+build/
+dist/
+cache/
+output/
+bin/*.exe
+bin/ffmpeg
+bin/ffprobe
+*.zip
+*.7z
+nul
+nul')
